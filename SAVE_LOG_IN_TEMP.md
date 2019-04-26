@@ -1,5 +1,4 @@
-`!SAVE_LOG_IN_PLUGIN_DIR;`
-`SAVE_LOG_IN_TEMP.`
+`!SAVE_LOG_IN_PLUGIN_DIR;` `SAVE_LOG_IN_TEMP.`
 
 I have implemented a fix for the problem reported at:
 
