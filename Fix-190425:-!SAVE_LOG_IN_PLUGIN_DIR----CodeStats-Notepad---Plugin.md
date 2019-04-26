@@ -1,6 +1,8 @@
 I have implemented a fix for the problem reported at:
 
-"Errors popping as I type in files that have extensions that are not supported (eg. .*cmd, *.au3) · Issue #8 · p0358/notepadpp-CodeStats" https://github.com/p0358/notepadpp-CodeStats/issues/8
+p0358/notepadpp-CodeStats
+> _*"Errors popping as I type in files that have extensions that are not supported (eg. .*cmd, *.au3)*_"
+> https://github.com/p0358/notepadpp-CodeStats/issues/8
 
 
 Details about the fix:
