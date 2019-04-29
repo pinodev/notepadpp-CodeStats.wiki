@@ -1,4 +1,4 @@
-`!SAVE_LOG_IN_PLUGIN_DIR;` `SAVE_LOG_IN_TEMP.`
+Wiki page: [HOTFIX 190429: `!SAVE_LOG_IN_PLUGIN_DIR;` ~> `SAVE_LOG_IN_TEMP.`](https://github.com/pinodev/notepadpp-CodeStats/wiki/SAVE_LOG_IN_TEMP_INSTEAD_OF_PLUGIN_DIR)
 
 I have implemented a fix for the problem reported at:
 
