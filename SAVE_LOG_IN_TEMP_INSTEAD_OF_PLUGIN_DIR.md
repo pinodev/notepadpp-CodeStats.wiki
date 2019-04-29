@@ -8,13 +8,14 @@ https://github.com/p0358/notepadpp-CodeStats/issues/8
 
 Details about the fix:
 
-Changeset:
+Changesets: (version 2 uses)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/f3234e (v1)
-- https://github.com/pinodev/notepadpp-CodeStats/commit/ca86c7 (v2)
+- https://github.com/pinodev/notepadpp-CodeStats/commit/349c48 (v2 - part 1: prepare hotfix with toggle)
+- https://github.com/pinodev/notepadpp-CodeStats/commit/ca86c7 (v2 - part 2: enable hotfix using #define)
 
 and the Binary DLL:
 - https://github.com/pinodev/notepadpp-CodeStats/releases/tag/v1.0.1.190425.f3234e (v1)
-- https://github.com/pinodev/notepadpp-CodeStats/releases/tag/v1.0.1.1904.ca86c7 (v1 BIS)
+- https://github.com/pinodev/notepadpp-CodeStats/releases/tag/v1.0.1.1904.ca86c7 (v2)
 
 (tested with Notepad++ 7.6.6)
 
