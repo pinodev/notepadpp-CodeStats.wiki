@@ -26,5 +26,4 @@ P.
 
 --
 
-Cross-reference for notepadpp-CodeStats PinoDev's HOTFIX 2019-04-29:
-- [(WIKI) `!SAVE_LOG_IN_PLUGIN_DIR;` ~> `SAVE_LOG_IN_TEMP.`](https://github.com/pinodev/notepadpp-CodeStats/wiki/LogFileLocationHotfix1904)
+Cross-reference for [HOTFIX/Relase v1.0.1.1904.ca86c7](https://github.com/pinodev/notepadpp-CodeStats/wiki/LogFileLocationHotfix1904) -- Do not save the log file in the AppData plugin's directory, use the TEMP directory instead. (WIKI PAGE)
