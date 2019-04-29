@@ -1,3 +1,5 @@
+`SAVE_LOG_IN_TEMP_INSTEAD_OF_PLUGIN_DIR`
+
 I have implemented a fix for the problem reported at:
 
 p0358/notepadpp-CodeStats
@@ -25,4 +27,4 @@ P.
 --
 
 Cross-reference for notepadpp-CodeStats PinoDev's HOTFIX 2019-04-29:
-- [(WIKI) `!SAVE_LOG_IN_PLUGIN_DIR;` ~> `SAVE_LOG_IN_TEMP.`](https://github.com/pinodev/notepadpp-CodeStats/wiki/SAVE_LOG_IN_TEMP_INSTEAD_OF_PLUGIN_DIR)
+- [(WIKI) `!SAVE_LOG_IN_PLUGIN_DIR;` ~> `SAVE_LOG_IN_TEMP.`](https://github.com/pinodev/notepadpp-CodeStats/wiki/LogFileLocationHotfix1904)
