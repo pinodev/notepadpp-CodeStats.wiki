@@ -13,9 +13,10 @@ Changesets: (version 2 uses a backward compatible #define-based toggle)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/349c48 (v2 - part 1: prepare hotfix with toggle)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/ca86c7 (v2 - part 2: enable hotfix using #define)
 
-and the Binary DLL:
+and the Binary DLLs:
 - https://github.com/pinodev/notepadpp-CodeStats/releases/tag/v1.0.1.190425.f3234e (v1)
 - https://github.com/pinodev/notepadpp-CodeStats/releases/tag/v1.0.1.1904.ca86c7 (v2)
+- also at https://ci.appveyor.com/project/pinodev/notepadpp-codestats/builds/24170834
 
 (tested with Notepad++ 7.6.6)
 
