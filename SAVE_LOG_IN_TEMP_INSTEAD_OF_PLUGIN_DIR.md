@@ -8,7 +8,7 @@ https://github.com/p0358/notepadpp-CodeStats/issues/8
 
 Details about the fix:
 
-Changesets: (version 2 uses)
+Changesets: (version 2 uses a backward compatible #define-based toggle)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/f3234e (v1)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/349c48 (v2 - part 1: prepare hotfix with toggle)
 - https://github.com/pinodev/notepadpp-CodeStats/commit/ca86c7 (v2 - part 2: enable hotfix using #define)
