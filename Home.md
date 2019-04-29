@@ -1,3 +1,3 @@
 Welcome to the notepadpp-CodeStats wiki!
 
-[HOTFIX 190425: !SAVE_LOG_IN_PLUGIN_DIR](https://github.com/pinodev/notepadpp-CodeStats/wiki/SAVE_LOG_IN_TEMP_INSTEAD_OF_PLUGIN_DIR)
+[HOTFIX/Relase v1.0.1.1904.ca86c7: Do not save the log file in the AppData plugin's directory, use the TEMP directory instead.](https://github.com/pinodev/notepadpp-CodeStats/wiki/LogFileLocationHotfix1904)
