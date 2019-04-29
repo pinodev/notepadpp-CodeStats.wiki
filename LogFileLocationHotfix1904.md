@@ -16,7 +16,7 @@ _"Errors popping as I type in files that have extensions that are not supported 
 https://github.com/p0358/notepadpp-CodeStats/issues/8
 
 Changesets:
-- ***[Part 1: prepare hotfix with toggle](https://github.com/pinodev/notepadpp-CodeStats/commit/349c48) # << Pull Request***
+- ***[Part 1: prepare hotfix with toggle](https://github.com/pinodev/notepadpp-CodeStats/commit/349c48) # << [Pull Request](https://github.com/p0358/notepadpp-CodeStats/pull/9)***
 - [Part 2: enable hotfix using #define](https://github.com/pinodev/notepadpp-CodeStats/commit/ca86c7)
 
 and the Binary DLLs:
